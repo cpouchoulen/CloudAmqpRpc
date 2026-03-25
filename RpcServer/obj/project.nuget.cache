@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "K9ApCwo8ABc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcServer\\RpcServer.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.5\\microsoft.extensions.configuration.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.5\\microsoft.extensions.configuration.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.configuration.environmentvariables\\10.0.5\\microsoft.extensions.configuration.environmentvariables.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.configuration.fileextensions\\10.0.5\\microsoft.extensions.configuration.fileextensions.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.configuration.json\\10.0.5\\microsoft.extensions.configuration.json.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.5\\microsoft.extensions.fileproviders.abstractions.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.fileproviders.physical\\10.0.5\\microsoft.extensions.fileproviders.physical.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.filesystemglobbing\\10.0.5\\microsoft.extensions.filesystemglobbing.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.5\\microsoft.extensions.primitives.10.0.5.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\rabbitmq.client\\7.2.1\\rabbitmq.client.7.2.1.nupkg.sha512",
+    "C:\\Users\\ChristianPouchoulen\\.nuget\\packages\\system.threading.ratelimiting\\8.0.0\\system.threading.ratelimiting.8.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

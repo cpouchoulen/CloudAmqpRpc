@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "RpcServer\\RpcServer.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "RpcClient\\RpcClient.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

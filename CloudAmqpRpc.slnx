@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="RpcClient/RpcClient.csproj" />
+  <Project Path="RpcServer/RpcServer.csproj" />
+</Solution>

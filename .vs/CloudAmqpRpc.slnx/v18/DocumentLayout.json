@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BEABB1E-89CF-B3D0-A225-AF22B53D1C58}|RpcServer\\RpcServer.csproj|c:\\users\\christianpouchoulen\\source\\repos\\cloudamqprpc\\rpcserver\\rpcserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6BEABB1E-89CF-B3D0-A225-AF22B53D1C58}|RpcServer\\RpcServer.csproj|solutionrelative:rpcserver\\rpcserver.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BEABB1E-89CF-B3D0-A225-AF22B53D1C58}|RpcServer\\RpcServer.csproj|c:\\users\\christianpouchoulen\\source\\repos\\cloudamqprpc\\rpcserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BEABB1E-89CF-B3D0-A225-AF22B53D1C58}|RpcServer\\RpcServer.csproj|solutionrelative:rpcserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{783EB80F-A2D0-7B91-B77E-7F3DF58A78B4}|RpcClient\\RpcClient.csproj|c:\\users\\christianpouchoulen\\source\\repos\\cloudamqprpc\\rpcclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{783EB80F-A2D0-7B91-B77E-7F3DF58A78B4}|RpcClient\\RpcClient.csproj|solutionrelative:rpcclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcServer\\Program.cs",
+              "RelativeDocumentMoniker": "RpcServer\\Program.cs",
+              "ToolTip": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcServer\\Program.cs",
+              "RelativeToolTip": "RpcServer\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:10:17.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RpcServer",
+              "DocumentMoniker": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcServer\\RpcServer.csproj",
+              "RelativeDocumentMoniker": "RpcServer\\RpcServer.csproj",
+              "ToolTip": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcServer\\RpcServer.csproj",
+              "RelativeToolTip": "RpcServer\\RpcServer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T15:10:03.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcClient\\Program.cs",
+              "RelativeDocumentMoniker": "RpcClient\\Program.cs",
+              "ToolTip": "C:\\Users\\ChristianPouchoulen\\source\\repos\\CloudAmqpRpc\\RpcClient\\Program.cs",
+              "RelativeToolTip": "RpcClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-25T15:01:41.694Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
